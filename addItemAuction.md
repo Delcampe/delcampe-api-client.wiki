@@ -124,10 +124,11 @@ $data['prefered_end_day']            = 'mon';
 $data['prefered_end_hour']           = '15:00';
 
 //OPTIONAL IMAGES
-$data['images']                      = array('http://www.mypictures.com/pic1.jpg',
-                                             'http://www.mypictures.com/pic2.jpg',
-                                             'http://www.mypictures.com/pic3.jpg'
-                                            );
+$data['images']                      = array(
+    'http://www.mypictures.com/pic1.jpg',
+    'http://www.mypictures.com/pic2.jpg',
+    'http://www.mypictures.com/pic3.jpg'
+);
 
 //FUNCTION CALL
 $objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
