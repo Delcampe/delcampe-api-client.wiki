@@ -93,6 +93,7 @@ Note : for 'itemAuctionParam', php developers can use an array in place of an ob
 
 # Code example (PHP)
 
+```
 // MANDATORY DATA
 $data['id_country']                  = 0;
 $data['id_category']                 = 80;
@@ -141,4 +142,4 @@ if ($return->status === true) {
     var_export($return->errorMsg, 1);
   } 
 }
-
+```
