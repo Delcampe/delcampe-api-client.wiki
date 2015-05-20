@@ -4,6 +4,7 @@ Call this function to get a list of API functions you are authorized to call
 
 * syntax : getAuthorizedActions(string token) 
 
+|Param|Type|Description|
 |---|---|---|
 |token|string|Secret token. See [authenticateUser()](authenticateUser)|
 
