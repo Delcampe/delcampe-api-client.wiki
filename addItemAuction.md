@@ -16,11 +16,11 @@ Note : There is no need to put the description, even with HTML tags, in a CDATA.
 |Param|Type|Description|
 |---|---|---|
 |token|string|Secret token. See [authenticateUser()](authenticateUser)|
-|itemAuctionParam|object, array|Contains the data needed to create an auction item|
+|itemAuctionParam|object|Contains the data needed to create an auction item|
 
-*Note : for parameter 2, php developers can use an array in place of an object. See PHP code example 
+Note : for 'itemAuctionParam', php developers can use an array in place of an object. See PHP code example 
 
-### SOAP envelope
+#### SOAP envelope
 ```
 <SOAP-ENV:Envelope 
         xmlns:SOAP-ENV='http://schemas.xmlsoap.org/soap/envelope/'
@@ -69,10 +69,10 @@ Note : There is no need to put the description, even with HTML tags, in a CDATA.
 
 # Response
 
-    ResponseSimple, giving you more information on the function call result 
+* [[ResponseSimple]]
 
-    SOAP envelope 
-
+#### SOAP envelope
+```
 <SOAP-ENV:Envelope SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
 <SOAP-ENV:Body>
 <SOAP-ENV:addItemAuctionResponse>
@@ -85,12 +85,13 @@ Note : There is no need to put the description, even with HTML tags, in a CDATA.
 </SOAP-ENV:addItemAuctionResponse>
 </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
+```
 
-Notification
+# Notification
+* [[Seller_Item_Add]]
+* [[Seller_Item_Add_Error_Image]]
 
-    Seller_Item_Add or Seller_Item_Add_Error_Image 
-
-Code example (PHP)
+# Code example (PHP)
 
 // MANDATORY DATA
 $data['id_country']                  = 0;
