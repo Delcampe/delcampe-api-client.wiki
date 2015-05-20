@@ -19,7 +19,7 @@ Call this function to get a list of API functions you are authorized to call
     SOAP-ENV:encodingStyle='http://schemas.xmlsoap.org/soap/encoding/'>
     <SOAP-ENV:Body>
         <SOAP-ENV:getAuthorizedActions>
-          <token xsi:type="xsd:string">1c7f17c10173b1209a0457113f0cc6ff</token>
+            <token xsi:type="xsd:string">1c7f17c10173b1209a0457113f0cc6ff</token>
         </SOAP-ENV:getAuthorizedActions>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
@@ -32,81 +32,81 @@ Call this function to get a list of API functions you are authorized to call
 #### SOAP envelope
 ```
 <SOAP-ENV:Envelope SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
-    <SOAP-ENV:Body>
-        <SOAP-ENV:getAuthorizedActionsResponse>
+  <SOAP-ENV:Body>
+    <SOAP-ENV:getAuthorizedActionsResponse>
       <getAuthorizedActionsReturn xsi:type="ns1:ResponseComplex">
-      <data SOAP-ENC:arrayType="ns1:String[21]" xsi:type="ns1:ArrayOfString">
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getNotificationSettings</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">addNotificationSetting</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">setDefaultNotificationUrl</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">setDefaultNotificationEmail</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">setDefaultFailOverNotificationEmail</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">changeNotificationStatus</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMyOpenItemAuctionList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMySoldItemAuctionList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMyClosedUnsoldItemAuctionList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMyOpenItemFixedPriceList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMySoldItemFixedPriceList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getMyClosedUnsoldItemFixedPriceList</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getItemInfo</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">addItemAuction</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">addItemFixedPrice</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">closeItem</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">updateItem</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">closeItemPriority</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">getItemInfoByPersonalReference</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">addItemAuctionBulk</data>
-        </item>
-        <item xsi:type="ns1:String">
-          <data xsi:type="xsd:string">addItemFixedPriceBulk</data>
-        </item>
-      </data>
-      <status xsi:type="xsd:boolean">true</status>
-      <errorMsg xsi:nil="true"/>
-      <personal_reference xsi:nil="true"/>
+        <data SOAP-ENC:arrayType="ns1:String[21]" xsi:type="ns1:ArrayOfString">
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getNotificationSettings</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">addNotificationSetting</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">setDefaultNotificationUrl</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">setDefaultNotificationEmail</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">setDefaultFailOverNotificationEmail</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">changeNotificationStatus</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMyOpenItemAuctionList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMySoldItemAuctionList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMyClosedUnsoldItemAuctionList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMyOpenItemFixedPriceList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMySoldItemFixedPriceList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getMyClosedUnsoldItemFixedPriceList</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getItemInfo</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">addItemAuction</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">addItemFixedPrice</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">closeItem</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">updateItem</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">closeItemPriority</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">getItemInfoByPersonalReference</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">addItemAuctionBulk</data>
+          </item>
+          <item xsi:type="ns1:String">
+            <data xsi:type="xsd:string">addItemFixedPriceBulk</data>
+          </item>
+        </data>
+        <status xsi:type="xsd:boolean">true</status>
+        <errorMsg xsi:nil="true"/>
+        <personal_reference xsi:nil="true"/>
       </getAuthorizedActionsReturn>
     </SOAP-ENV:getAuthorizedActionsResponse>
-    </SOAP-ENV:Body>
-    </SOAP-ENV:Envelope>
+  </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
 
 # Code example (PHP)
@@ -116,14 +116,14 @@ $objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
 if ($return->status === true) {
-  $return = $objSoapClient->getAuthorizedActions($return->data);
+    $return = $objSoapClient->getAuthorizedActions($return->data);
 
-  if ($return->status === true) {
-    foreach ($return->data as $objValue) {     
-      var_export($objValue->data, 1);
-    }
-  } else {
-    var_export($return->errorMsg, 1);
-  } 
+    if ($return->status === true) {
+        foreach ($return->data as $objValue) {     
+            var_export($objValue->data, 1);
+        }
+    } else {
+        var_export($return->errorMsg, 1);
+    } 
 }
 ```
