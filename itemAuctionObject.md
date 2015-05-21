@@ -1,4 +1,4 @@
-ItemAuctionParam is an object with 25 datafields, containing the data needed to create an ItemAuction item
+itemAuctionObject is an object with 25 datafields, containing the data needed to create an ItemAuction item
         
 |Param|type|Description|Mandatory|
 |---|---|---|---|
