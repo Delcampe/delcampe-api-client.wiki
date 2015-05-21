@@ -13,9 +13,9 @@ _Note : There is no need to put the description, even with HTML tags, in a CDATA
 |Param|Type|Description|
 |---|---|---|
 |token|string|Secret token. See [authenticateUser()](authenticateUser)|
-|itemFixedPriceParam|object|Contains the data needed to create a fixed price item. |
+|itemFixedPriceObject|object|Contains the data needed to create a fixed price item. |
 
-Note : for 'itemFixedPriceParam', PHP developers can use an array in place of an object. See PHP code example 
+Note : for 'itemFixedPriceObject', PHP developers can use an array in place of an object. See PHP code example hereunder
 
 #### SOAP envelope
 ```
