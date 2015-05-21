@@ -2,7 +2,7 @@ ItemAuctionParam is an object with 25 datafields, containing the data needed to 
         
 |Param|type|Description|Mandatory|
 |---|---|---|---|
-|country|integer|id of the country related to the item. See [[AuthorizedValues]] to have details on values for this field|Mandatory|
+|id_country|integer|id of the country related to the item. See [[AuthorizedValues]] to have details on values for this field|Mandatory|
 |id_category|integer|id of the category related to the item. See [[AuthorizedValues]] to have details on values for this field|Mandatory|
 |title|string|title of the item. Maximum 120 characters long|Mandatory|
 |subtitle|string|subtitle of the item. Maximum 120 characters long||
@@ -26,4 +26,4 @@ ItemAuctionParam is an object with 25 datafields, containing the data needed to 
 |option_topcategory|boolean|option chosen (true) or not (false) for the item||
 |option_toplisting|boolean|option chosen (true) or not (false) for the item||
 |option_topmain|boolean|option chosen (true) or not (false) for the item||
-|image|array|Array of String objects containing URL of the images|optional|
+|images|array|Array of String objects containing URL of the images|optional|
