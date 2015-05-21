@@ -1,1 +1,2 @@
+* [[ResponseSimple]]
 * [[ResponseCategory]]
