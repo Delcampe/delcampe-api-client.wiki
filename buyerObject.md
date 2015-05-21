@@ -1,6 +1,7 @@
 buyerObject is an object with 14 datafields.
 
 |Param|Type|Description|
+|---|---|---|
 |buyer_id|integer||
 |buyer_nickname|string||
 |buyer_email|string||
