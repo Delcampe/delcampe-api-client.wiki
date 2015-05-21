@@ -1,3 +1,4 @@
+* [[itemObject]]
 * [[itemAuctionObject]]
 * [[itemFixedPriceObject]]
 * [[categoryObject]]
