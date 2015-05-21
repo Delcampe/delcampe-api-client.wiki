@@ -1,7 +1,7 @@
 |Method|Description|
 |---|---|---|
 |[addItemAuction()](addItemAuction)|Call this resource to add a new auction on the Delcampe website|
-|[addItemFixedPrice()](addItemAuction)|Call this resource to add a new fixed price item on the Delcampe website|
+|[addItemFixedPrice()](addItemFixedPrice)|Call this resource to add a new fixed price item on the Delcampe website|
     
 
     addItemAuctionBulk()
