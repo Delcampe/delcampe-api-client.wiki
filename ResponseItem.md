@@ -10,7 +10,6 @@ ResponseItem is an object, returned by some API functions, with 4 datafields.
 * If status is true
     * data will be filled with relevant information
     * errorMsg will be empty 
-
 * If status is false
     * data will be empty
     * errorMsg will be filled with relevant information 
