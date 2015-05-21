@@ -90,12 +90,12 @@ if ($return->status === true) {
 
 You can use the following links to get ready-to-use printable lists:
 
-* ALL Categories
-* Stamps Categories
-* Postcards Categories
-* Coins Categories
-* Books Categories
-* Other Collections Categories
-* Phonecards Categories
-* Pins Categories
-* Old Paper Categories 
+* [ALL Categories](http://www.delcampe.net/categories_print.php?language=E&site=0)
+* [Stamps Categories](http://www.delcampe.net/categories_print.php?language=E&site=1)
+* [Postcards Categories](http://www.delcampe.net/categories_print.php?language=E&site=2)
+* [Coins Categories](http://www.delcampe.net/categories_print.php?language=E&site=3)
+* [Books Categories](http://www.delcampe.net/categories_print.php?language=E&site=4)
+* [Other Collections Categories](http://www.delcampe.net/categories_print.php?language=E&site=5)
+* [Phonecards Categories](http://www.delcampe.net/categories_print.php?language=E&site=6)
+* [Pins Categories](http://www.delcampe.net/categories_print.php?language=E&site=7)
+* [Old Paper Categories](http://www.delcampe.net/categories_print.php?language=E&site=8)
