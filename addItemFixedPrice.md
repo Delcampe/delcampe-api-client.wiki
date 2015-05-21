@@ -11,7 +11,7 @@ Note : There is no need to put the description, even with HTML tags, in a CDATA.
 **Warning: there's no sandbox to make your tests**. The items you'll send will be seen by every Delcampe member. We encourage you thus to send your Test items in small quantity and to immediately close them when your test is done. 
 
 # Call
-* syntax : addItemFixedPrice(string token, object [[itemFixedPriceParam]]) 
+* syntax : addItemFixedPrice(string token, object [[itemFixedPriceObject]]) 
 
 |Param|Type|Description|
 |---|---|---|
