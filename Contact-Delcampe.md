@@ -1,4 +1,6 @@
-To request your API key or simply get more info about the API, contact the [Delcampe API Support](mailto:support_api@delcampe.com&SUBJECT=API%20key%20request&BODY=API%20key%20request) 
+To request your API key or simply get more info about the API,
+
+* contact the [Delcampe API Support](mailto:support_api@delcampe.com&SUBJECT=API%20key%20request&BODY=API%20key%20request) 
 
 # Contact the project team
 
