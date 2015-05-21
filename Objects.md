@@ -6,6 +6,7 @@
 |[[categoryObject]]|Contains info about Delcampe categories|
 |[[notificationSettingObject]]|Contains info about your notification settings|
 |[[stringObject]]|Contains simple string|
+|[[wantedActionsObject]]||
 
 # List of objects sent to Delcampe
 
