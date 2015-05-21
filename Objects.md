@@ -1,0 +1,3 @@
+* [[itemAuctionObject]]
+* [[itemFixedPriceObject]]
+* [[categoryObject]]
