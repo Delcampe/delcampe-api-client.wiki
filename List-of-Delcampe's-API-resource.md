@@ -4,6 +4,7 @@
 |[addItemFixedPrice()](addItemFixedPrice)|Call this resource to add a new fixed price item on the Delcampe website|
 |[authenticateUser()](authenticateUser)|Call this resource to authenticate yourself using your API Key|
 |[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
+|[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
 
     addItemAuctionBulk()
     addItemFixedPriceBulk()
@@ -17,7 +18,7 @@
 
     getAuthorizedCloseItemReasons()
     getAvailableNotifications()
-    getCategoryList()
+    
     getFieldsNamesForItemAuction()
     getFieldsNamesForItemFixedPrice()
     getItemInfo()
