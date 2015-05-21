@@ -2,18 +2,19 @@
 |---|---|---|
 |[addItemAuction()](addItemAuction)|Call this resource to add a new auction on the Delcampe website|
 |[addItemFixedPrice()](addItemFixedPrice)|Call this resource to add a new fixed price item on the Delcampe website|
-    
+|[authenticateUser()](authenticateUser)|Call this resource to authenticate yourself using your API Key|
+|[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
 
     addItemAuctionBulk()
     addItemFixedPriceBulk()
     addNotificationSetting()
-    authenticateUser()
+
     changeNotificationStatus()
     closeItem()
     closeItemPriority()
     getAccessKey()
     getApiKey()
-    getAuthorizedActions()
+
     getAuthorizedCloseItemReasons()
     getAvailableNotifications()
     getCategoryList()
