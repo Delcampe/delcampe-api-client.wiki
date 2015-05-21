@@ -2,6 +2,7 @@
 - [[List of Delcampe's API resource]]
 - [[Authorized Values]]
 - [[Responses]]
+- [[Objects]]
 - [[Notifications]]
 - [[SOAP Documentation]]
 - [[Contact Delcampe]]
