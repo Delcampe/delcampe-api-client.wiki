@@ -1,5 +1,3 @@
-# Welcome !
-
 The Delcampe API allows you to communicate easily with the Delcampe.net services. It allows you to start sales, close them, be informed when items are sold, etc.
 
 This site is aimed for developers. If you are a collectible company and are searching information over the API, please contact Delcampe.net.
