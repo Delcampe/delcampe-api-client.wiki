@@ -20,7 +20,7 @@ Language :
     * 'N' : nederlands 
 
 #### SOAP envelope
-
+```
 <SOAP-ENV:Envelope 
     xmlns:SOAP-ENV='http://schemas.xmlsoap.org/soap/envelope/'
     xmlns:xsd='http://www.w3.org/2001/XMLSchema'
@@ -36,13 +36,13 @@ Language :
         </SOAP-ENV:getCategoryList>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
-
+```
 # Response
 
 * [[ResponseCategory]], giving you a list of Delcampe's categories (regarding parent ID set) 
 
 #### SOAP envelope
-
+```
 <SOAP-ENV:Envelope SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
     <SOAP-ENV:Body>
         <SOAP-ENV:getCategoryListResponse>
@@ -67,9 +67,9 @@ Language :
         </SOAP-ENV:getCategoryListResponse>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
-
+```
 # Code example (PHP)
-
+```
 //FUNCTION CALL
 $objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
@@ -85,7 +85,7 @@ if ($return->status === true) {
         var_export($return->errorMsg, 1);
     } 
 }
-
+```
 # Notes
 
 You can use the following links to get ready-to-use printable lists:
