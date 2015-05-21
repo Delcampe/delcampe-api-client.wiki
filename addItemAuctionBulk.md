@@ -16,7 +16,7 @@ _Note : There is no need to put the description, even with HTML tags, in a CDATA
 |token|string|Secret token. See [authenticateUser()](authenticateUser)|
 |itemAuctionArray|array|array of multiple [[itemAuctionObject]]|
 
-Note : for 'itemAuctionParam', php developers can use an array in place of an object. See PHP code example 
+Note : for 'itemAuctionArray', php developers can use an array of arrays in place of an array of objects. See PHP code example hereunder
 
 #### SOAP envelope
 ```
