@@ -138,10 +138,11 @@ for ($i = 0; $i < 100; $i++) {
   $data['prefered_end_hour']           = '15:00';
 
   //OPTIONAL IMAGES
-  $data['images']                      = array('http://www.mypictures.com/pic1.jpg',
-                                               'http://www.mypictures.com/pic2.jpg',
-                                               'http://www.mypictures.com/pic3.jpg'
-                                              );
+  $data['images']                      = array(
+    'http://www.mypictures.com/pic1.jpg',
+    'http://www.mypictures.com/pic2.jpg',
+    'http://www.mypictures.com/pic3.jpg'
+  );
 
   $dataBulk['data'][] = $data; //Updated syntax !
 }
@@ -155,22 +156,22 @@ $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 if ($return->status === true) {
   $return = $objSoapClient->addItemFixedPriceBulk($return->data, $dataBulk);
 
-    if (false === $return->status) {
-        //Insert KO 
-        if (!is_null($return->data)) {    
-            //To list items in error, based on the personal reference of each item
-            foreach ($return->data as $data) {
-                if (false === $data->status) {
-                    var_export($data->errorMsg . ' for Item :' . $data->persRef, 1);
-                }                    
-            }
-        } else {
-            //General error (not authorized to call this method, too much items to insert, ...)
-            var_export($return->errorMsg, 1);
-        }     
+  if (false === $return->status) {
+    //Insert KO 
+    if (!is_null($return->data)) {    
+      //To list items in error, based on the personal reference of each item
+      foreach ($return->data as $data) {
+        if (false === $data->status) {
+          var_export($data->errorMsg . ' for Item :' . $data->persRef, 1);
+        }                    
+      }
     } else {
-        //Insert OK
-        var_export($return->data[0]->data, 1);
-    }
+      //General error (not authorized to call this method, too much items to insert, ...)
+      var_export($return->errorMsg, 1);
+    }     
+  } else {
+    //Insert OK
+    var_export($return->data[0]->data, 1);
+  }
 }
 ```
