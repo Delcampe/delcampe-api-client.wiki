@@ -26,4 +26,4 @@ ItemFixedPriceParam is an object with 25 datafields, containing the data needed 
 |option_topcategory|boolean|option chosen (true) or not (false) for the item||
 |option_toplisting|boolean|option chosen (true) or not (false) for the item||
 |option_topmain|boolean|option chosen (true) or not (false) for the item||
-|image|array|Array of String objects containing URL of the images|optional|
+|images|array|Array of String objects containing URL of the images|optional|
