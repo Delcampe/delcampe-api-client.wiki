@@ -1,12 +1,9 @@
-To check if you have access to this function, call [getAuthorizedActions()](getAuthorizedActions).
+* To check if you have access to this function, call [getAuthorizedActions()](getAuthorizedActions).
+* Call this function to add a new fixed price item on Delcampe website.
+* This new item will be placed in a queue and processed later.
+* You can place a maximum of 99 pictures for each item.
 
-Call this function to add a new fixed price item on Delcampe website.
-
-This new item will be placed in a queue and processed later.
-
-You can place a maximum of 99 pictures for each item.
-
-Note : There is no need to put the description, even with HTML tags, in a CDATA.
+_Note : There is no need to put the description, even with HTML tags, in a CDATA._
 
 **Warning: there's no sandbox to make your tests**. The items you'll send will be seen by every Delcampe member. We encourage you thus to send your Test items in small quantity and to immediately close them when your test is done. 
 
