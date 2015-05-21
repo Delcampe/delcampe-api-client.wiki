@@ -2,3 +2,4 @@
 * [[ResponseSimpleBulk]]
 * [[ResponseCategory]]
 * [[ResponseAccessKey]]
+* [[ResponseApiKey]]
