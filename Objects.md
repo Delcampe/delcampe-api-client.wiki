@@ -2,8 +2,9 @@
 
 |Object|Description|
 |---|---|
-|[[itemObject]]|Contains all item data|
+|[[itemObject]]|Contains info about an item|
 |[[categoryObject]]|Contains info about Delcampe categories|
+|[[notificationSettingObject]]|Contains info about your notification settings|
 
 # List of objects sent to Delcampe
 
