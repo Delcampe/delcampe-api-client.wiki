@@ -1,4 +1,4 @@
-ItemFixedPriceParam is an object with 25 datafields, containing the data needed to create an ItemFixedPrice item
+itemFixedPriceObject is an object with 25 datafields, containing the data needed to create an ItemFixedPrice item
         
 |Param|type|Description|Mandatory|
 |---|---|---|---|
