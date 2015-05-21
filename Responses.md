@@ -5,3 +5,4 @@
 * [[ResponseAccessKey]]
 * [[ResponseApiKey]]
 * [[ResponseComplex]]
+* [[ResponseNotificationSetting]]
