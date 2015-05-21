@@ -11,7 +11,7 @@ Call this function to get the list of Delcampe's categories you can set in [addI
 |parentCategoryID|integer|The parent category ID. If you don't specify a parent category ID, it returns all Delcampe's parent categories tree.|Optional|
 |showOnlyLeaves|integer|Default value : 0. Possible values : 0 or 1. If set to 1, this function returns only the categories in wich you can post items (leaves-categories, without child category under it). If set to 0, it returns all the parent categories.|Optional|
 
-Language : 
+* Language : 
     * 'E' : english
     * 'F' : français
     * 'I' : italiano
