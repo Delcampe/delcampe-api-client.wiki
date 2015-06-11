@@ -12,14 +12,13 @@
 |[getAccessKey()](getAccessKey)|Call this function to get an access key, used only for third-party applications|
 |[getApiKey()](getApiKey)|Call this function to get an api key , used only for third-party applications|
 |[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
+|[getAuthorizedCloseItemReasons()](getAuthorizedCloseItemReasons)|Call this function to get the list of authorized reasons to close an item|
 |[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
 
     
 
     
 
-
-    getAuthorizedCloseItemReasons()
     getAvailableNotifications()
     
     getFieldsNamesForItemAuction()
