@@ -63,6 +63,3 @@ if ($return->status === true) {
   }
 }
 ```
-
-# Note
-Use [getItemInfo()](getItemInfo) to get data for each returned ID. 
