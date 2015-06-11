@@ -22,10 +22,9 @@
 |[getMyClosedUnsoldItemAuctionList()](getMyClosedUnsoldItemAuctionList)|Call this function to get the list of unsold closed auction items.|
 |[getMyClosedUnsoldItemFixedPriceList()](getMyClosedUnsoldItemFixedPriceList)|Call this function to get the list of unsold closed fixed price items.|
 |[getMyOpenItemAuctionList()](getMyOpenItemAuctionList)|Call this function to get the list of open auction items.|
+|[getMyOpenItemFixedPriceList()](getMyOpenItemFixedPriceList)|Call this function to get the list of open fixed price items.|
 
 
-
-    getMyOpenItemFixedPriceList()
     getMySellerId()
     getMySoldItemAuctionList()
     getMySoldItemFixedPriceList()
