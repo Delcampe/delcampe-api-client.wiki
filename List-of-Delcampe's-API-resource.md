@@ -19,9 +19,10 @@
 |[getFieldsNamesForItemFixedPrice()](getFieldsNamesForItemFixedPrice)|Call this function to get a list of fields name you can use to handle a fixed price item|
 |[getItemInfo()](getItemInfo)|Call this function to get data on a specified item |
 |[getItemInfoByPersonalReference()](getItemInfoByPersonalReference)|Call this function to get data on a specified item, giving a personal reference|
+|[getMyClosedUnsoldItemAuctionList()](getMyClosedUnsoldItemAuctionList)|Call this function to get the list of unsold closed auction items.|
 
-    getItemInfoByPersonalReference()
-    getMyClosedUnsoldItemAuctionList()
+
+
     getMyClosedUnsoldItemFixedPriceList()
     getMyOpenItemAuctionList()
     getMyOpenItemFixedPriceList()
