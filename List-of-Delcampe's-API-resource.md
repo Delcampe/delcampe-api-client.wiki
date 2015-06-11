@@ -15,11 +15,10 @@
 |[getAuthorizedCloseItemReasons()](getAuthorizedCloseItemReasons)|Call this function to get the list of authorized reasons to close an item|
 |[getAvailableNotifications()](getAvailableNotifications)|Call this function to get a list of available notifications. |
 |[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
-
+|[getFieldsNamesForItemAuction()](getFieldsNamesForItemAuction)|Call this function to get a list of fields name you can use to handle an auction item|
+|[getFieldsNamesForItemFixedPrice()](getFieldsNamesForItemFixedPrice)|Call this function to get a list of fields name you can use to handle a fixed price item|
     
     
-    getFieldsNamesForItemAuction()
-    getFieldsNamesForItemFixedPrice()
     getItemInfo()
     getItemInfoByPersonalReference()
     getMyClosedUnsoldItemAuctionList()
