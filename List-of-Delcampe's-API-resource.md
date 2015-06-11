@@ -31,9 +31,9 @@
 |[getServerTime()](getServerTime)|Call this function to get Delcampe's server time|
 |[restartItem()](restartItem)|Call this function to restart a closed item|
 |[setDefaultFailOverNotificationEmail()](setDefaultFailOverNotificationEmail)|Call this function to set a failover email address|
+|[setDefaultNotificationEmail()](setDefaultNotificationEmail)|Call this function to set a default email address to wich all email notifications will be send.|
 
 
-    setDefaultNotificationEmail()
     setDefaultNotificationUrl()
     setFeedback()
     testNotification()
