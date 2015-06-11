@@ -3,7 +3,7 @@
 * For more information about Delcampe's notifications, see [[Notifications]].  
 
 # Call
-* syntax : setDefaultNotificationEmail(string token, string destination) 
+* syntax : setDefaultFailOverNotificationEmail(string token, string destination) 
 
 |Param|Type|Description|
 |---|---|---|
