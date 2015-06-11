@@ -27,12 +27,12 @@
 |[getMySoldItemFixedPriceList()](getMySoldItemFixedPriceList)|Call this function to get the list of sold fixed price items. |
 |[getMySoldItemBuyerInfo()](getMySoldItemBuyerInfo)|Call this function to get the data of one of your buyers.|
 |[getMySellerId()](getMySellerId)|Call this function to get the ID of the seller linked to the given token|
+|[getNotificationSettings()](getNotificationSettings)|Call this function to get your notifications settings.|
 
 
 
 
 
-    getNotificationSettings()
     getServerTime()
     restartItem()
     setDefaultFailOverNotificationEmail()
