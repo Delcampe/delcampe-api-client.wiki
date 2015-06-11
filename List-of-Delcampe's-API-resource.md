@@ -30,11 +30,9 @@
 |[getNotificationSettings()](getNotificationSettings)|Call this function to get your notifications settings.|
 |[getServerTime()](getServerTime)|Call this function to get Delcampe's server time|
 |[restartItem()](restartItem)|Call this function to restart a closed item|
+|[setDefaultFailOverNotificationEmail()](setDefaultFailOverNotificationEmail)|Call this function to set a failover email address|
 
 
-
-
-    setDefaultFailOverNotificationEmail()
     setDefaultNotificationEmail()
     setDefaultNotificationUrl()
     setFeedback()
