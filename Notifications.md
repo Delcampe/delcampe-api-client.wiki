@@ -21,3 +21,24 @@ In concrete terms, after a call of an API function, you will often receive a not
 * The different notifications are recognized by their type
 * You will receive the notifications in POST under the keyname delcampeNotification
 * To update a notification to the last version, you have to disable the older one (by calling [changeNotificationStatus()](changeNotificationStatus)) and set the new one (by calling [addNotificationSetting()](addNotificationSetting)). Doing so, you will have the newest version set automatically.
+
+# Code example (PHP) showing you how to handle XML notifications
+
+### To log the notification
+    $logfileName = './log/feedbackFromDelcampeApi' . date('Ymd') . '.log';
+
+    if (isset($_POST['delcampeNotification'])) {
+        $dataWrite = $_POST['delcampeNotification'];
+    }    
+       
+    $logFileHandler = fopen($logfileName, 'a');
+    chmod ($logFileHandler, 0666);
+    fwrite($logFileHandler, date('H:i:s') . ' | ' . $dataWrite . "\n");
+    fclose($logFileHandler);
+
+### To handle the XML notification as an object
+
+    if (isset($_POST['delcampeNotification'])) {
+        $dataWrite = $_POST['delcampeNotification'];
+        $parsedXml = simplexml_load_string($dataWrite);
+    } 
