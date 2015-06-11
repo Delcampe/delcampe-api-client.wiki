@@ -32,9 +32,9 @@
 |[restartItem()](restartItem)|Call this function to restart a closed item|
 |[setDefaultFailOverNotificationEmail()](setDefaultFailOverNotificationEmail)|Call this function to set a failover email address|
 |[setDefaultNotificationEmail()](setDefaultNotificationEmail)|Call this function to set a default email address to wich all email notifications will be send.|
+|[setDefaultNotificationUrl()](setDefaultNotificationUrl)|Call this function to set a default URL on wich all xml notifications will be send.|
 
 
-    setDefaultNotificationUrl()
     setFeedback()
     testNotification()
     updateItem() 
