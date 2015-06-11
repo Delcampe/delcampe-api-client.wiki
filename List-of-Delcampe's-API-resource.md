@@ -7,6 +7,7 @@
 |[addNotificationSetting()](addNotificationSetting)|Call this function to add a new notification destination for a specific notification type|
 |[authenticateUser()](authenticateUser)|Call this resource to authenticate yourself using your API Key|
 |[changeNotificationStatus()](changeNotificationStatus)|Call this function to change the status (on/off) of a specific notification.|
+|[closeItem()](closeItem)|Call this function to close an item on Delcampe website.|
 |[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
 |[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
 
@@ -15,7 +16,7 @@
     
 
 
-    closeItem()
+    
     closeItemPriority()
     getAccessKey()
     getApiKey()
