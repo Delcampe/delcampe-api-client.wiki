@@ -10,6 +10,7 @@
 |[closeItem()](closeItem)|Call this function to close an item on Delcampe website.|
 |[closeItemPriority()](closeItemPriority)|Call this function if you need to close **immediately** an item on Delcampe website.|
 |[getAccessKey()](getAccessKey)|Call this function to get an access key, used only for third-party applications|
+|[getApiKey()](getApiKey)|Call this function to get an api key , used only for third-party applications|
 |[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
 |[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
 
@@ -17,8 +18,6 @@
 
     
 
-
-    getApiKey()
 
     getAuthorizedCloseItemReasons()
     getAvailableNotifications()
