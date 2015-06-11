@@ -21,10 +21,10 @@
 |[getItemInfoByPersonalReference()](getItemInfoByPersonalReference)|Call this function to get data on a specified item, giving a personal reference|
 |[getMyClosedUnsoldItemAuctionList()](getMyClosedUnsoldItemAuctionList)|Call this function to get the list of unsold closed auction items.|
 |[getMyClosedUnsoldItemFixedPriceList()](getMyClosedUnsoldItemFixedPriceList)|Call this function to get the list of unsold closed fixed price items.|
+|[getMyOpenItemAuctionList()](getMyOpenItemAuctionList)|Call this function to get the list of open auction items.|
 
 
 
-    getMyOpenItemAuctionList()
     getMyOpenItemFixedPriceList()
     getMySellerId()
     getMySoldItemAuctionList()
