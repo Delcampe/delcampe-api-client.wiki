@@ -6,6 +6,7 @@
 |[addItemFixedPriceBulk()](addItemFixedPriceBulk)|Call this resource to add multiple fixed price items at once on the Delcampe website|
 |[addNotificationSetting()](addNotificationSetting)|Call this function to add a new notification destination for a specific notification type|
 |[authenticateUser()](authenticateUser)|Call this resource to authenticate yourself using your API Key|
+|[changeNotificationStatus()](changeNotificationStatus)|Call this function to change the status (on/off) of a specific notification.|
 |[getAuthorizedActions()](getAuthorizedActions)|Call this resource to get the list of available actions|
 |[getCategoryList()](getCategoryList)|Call this resource to get the list of Delcampe categories|
 
@@ -13,7 +14,7 @@
 
     
 
-    changeNotificationStatus()
+
     closeItem()
     closeItemPriority()
     getAccessKey()
