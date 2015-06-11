@@ -23,14 +23,15 @@
 |[getMyClosedUnsoldItemFixedPriceList()](getMyClosedUnsoldItemFixedPriceList)|Call this function to get the list of unsold closed fixed price items.|
 |[getMyOpenItemAuctionList()](getMyOpenItemAuctionList)|Call this function to get the list of open auction items.|
 |[getMyOpenItemFixedPriceList()](getMyOpenItemFixedPriceList)|Call this function to get the list of open fixed price items.|
-|[getMySellerId()](getMySellerId)|Call this function to get the ID of the seller linked to the given token|
 |[getMySoldItemAuctionList()](getMySoldItemAuctionList)|Call this function to get the list of sold auction items|
+|[getMySoldItemFixedPriceList()](getMySoldItemFixedPriceList)|Call this function to get the list of sold fixed price items. |
+|[getMySellerId()](getMySellerId)|Call this function to get the ID of the seller linked to the given token|
 
 
 
 
 
-    getMySoldItemFixedPriceList()
+
     getMySoldItemBuyerInfo()
     getNotificationSettings()
     getServerTime()
