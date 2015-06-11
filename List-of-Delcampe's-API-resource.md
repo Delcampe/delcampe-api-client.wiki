@@ -33,8 +33,6 @@
 |[setDefaultFailOverNotificationEmail()](setDefaultFailOverNotificationEmail)|Call this function to set a failover email address|
 |[setDefaultNotificationEmail()](setDefaultNotificationEmail)|Call this function to set a default email address to wich all email notifications will be send.|
 |[setDefaultNotificationUrl()](setDefaultNotificationUrl)|Call this function to set a default URL on wich all xml notifications will be send.|
-
-
-    setFeedback()
-    testNotification()
-    updateItem() 
+|[setFeedback()](setFeedback)|Call this function to set a feedback to one of your buyers.|
+|[testNotification()](testNotification)|Call this function to test the reception of a specific XML notification type.|
+|[updateItem()](updateItem)|Call this function to update an existing item.|
