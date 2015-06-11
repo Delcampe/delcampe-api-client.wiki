@@ -34,7 +34,7 @@ To help you, we propose for each API function code samples in PHP. We'll try to 
 # Documentation
 
 * [[How to start]]
-* [[List of Delcampe's API functions]]
+* [[List of Delcampe's API resource]]
 * There is an API forum on Delcampe's website. Please send an email to mailto:support_api@delcampe.com to ask an access to this forum. 
 
 # Feedback and contact
