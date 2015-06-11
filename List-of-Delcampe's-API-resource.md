@@ -29,12 +29,11 @@
 |[getMySellerId()](getMySellerId)|Call this function to get the ID of the seller linked to the given token|
 |[getNotificationSettings()](getNotificationSettings)|Call this function to get your notifications settings.|
 |[getServerTime()](getServerTime)|Call this function to get Delcampe's server time|
+|[restartItem()](restartItem)|Call this function to restart a closed item|
 
 
 
 
-
-    restartItem()
     setDefaultFailOverNotificationEmail()
     setDefaultNotificationEmail()
     setDefaultNotificationUrl()
