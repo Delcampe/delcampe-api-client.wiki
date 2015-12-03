@@ -103,7 +103,7 @@ $data['personal_reference']          = 'My personal ref';
 //OPTIONAL DATA
 $data['date_end']                    = '2010-07-01 10:00:00';
 $data['duration']                    = 10;
-$data['description']                 = 'My description'
+$data['description']                 = 'My description';
 $data['renew']                       = 2;
 $data['option_lastminutebidding']    = true;
 $data['option_privatebidding']       = false;
