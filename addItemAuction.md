@@ -101,7 +101,6 @@ $data['title']                       = 'My title';
 $data['personal_reference']          = 'My personal ref';
 
 //OPTIONAL DATA
-$data['price_reserve']               = '5.00';
 $data['date_end']                    = '2010-07-01 10:00:00';
 $data['duration']                    = 10;
 $data['description']                 = 'My description'
