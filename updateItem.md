@@ -82,9 +82,30 @@
 
 ```
 //DATA TO UPDATE
-$data['personal_reference'] = 'MyPersRef';
-$data['title']              = 'My updated title';
-$data['description']        = 'My updated description'
+$data['id_country']                  = 0;
+$data['id_category']                 = 80;
+$data['price_starting']              = '1.00';
+$data['price_increment']             = '0.01';
+$data['currency']                    = 'EUR';
+$data['title']                       = 'My title';
+$data['personal_reference']          = 'My personal ref';
+$data['date_end']                    = '2010-07-01 10:00:00';
+$data['duration']                    = 10;
+$data['description']                 = 'My description';
+$data['renew']                       = 2;
+$data['option_lastminutebidding']    = true;
+$data['option_privatebidding']       = false;
+$data['option_subtitle']             = true;
+$data['subtitle']                    = 'My subtitle';
+$data['option_boldtitle']            = true;
+$data['option_highlight']            = false;
+$data['option_coloredborder']        = true;
+$data['option_toplisting']           = false;
+$data['option_topcategory']          = false;
+$data['option_topmain']              = false;
+$data['option_keepoptionsonrenewal'] = true;
+$data['prefered_end_day']            = 'mon';
+$data['prefered_end_hour']           = '15:00';
 
 //FUNCTION CALL
 $objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
