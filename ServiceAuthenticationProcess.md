@@ -9,7 +9,7 @@ The purpose of the thirdparty authentication is to provide to an application (yo
 
 Your website proposes to the customer to manage his Delcampe account, and so, to make a link with our API.
 
-#Step 2
+# Step 2
 
 Your website calls the following API function : [getAccessKey()](getAccessKey)
 
