@@ -29,6 +29,6 @@ Your application redirects the customer to the Delcampe website using the URL re
 
 Delcampe displays a page of rights you need to manage the customer account. The customer accepts or rejects your request, and is then redirected to your application (using the URL you provided in step 2).
 
-#Step 5
+# Step 5
 
 Your application can now call [getApiKey()](getApiKey ) with the Access key. Depending on the decision of the customer, you'll receive the API key or not : see [[ResponseApiKey]] for more details.
