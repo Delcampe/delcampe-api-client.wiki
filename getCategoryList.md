@@ -71,7 +71,7 @@ Call this function to get the list of Delcampe's categories you can set in [addI
 # Code example (PHP)
 ```
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
 if ($return->status === true) {
