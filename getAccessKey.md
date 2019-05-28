@@ -83,7 +83,7 @@ $objWantedAction6->data = 'getMySoldItemAuctionList';
 $objWantedActions->data = array($objWantedAction1, $objWantedAction2, $objWantedAction3, $objWantedAction4, $objWantedAction5, $objWantedAction6);
 
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
 if ($return->status === true) {
