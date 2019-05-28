@@ -1,6 +1,6 @@
 # Documentation on the WSDL file
 
-* [[http://api.delcampe.net/soap.php?wsdl]]
+* [[https://api.delcampe.net/soap.php?wsdl]]
 * [[http://xmethods.net/ve2/WSDLAnalyzer.po?wsdlurl=http%3A%2F%2Fapi.delcampe.net%2Fsoap.php%3Fwsdl&submit=submit]]
 
 # Sample Clients
@@ -10,7 +10,7 @@
 #### With PECL (native in php)
 ```
 <?php
-    $objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+    $objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
     var_export($objSoapClient->getServerTime());
 ?>
 ```
@@ -19,7 +19,7 @@
 ```
 <?php
     Zend_Loader::loadClass('Zend_Soap_Client');
-    $objSoapClient = new Zend_Soap_Client('http://api.delcampe.net/soap.php?wsdl');
+    $objSoapClient = new Zend_Soap_Client('https://api.delcampe.net/soap.php?wsdl');
     var_export($objSoapClient->getServerTime());
 }
 ?>
@@ -29,7 +29,7 @@
 ```
 <?php
     require_once('nusoap.php');
-    $objSoapClient = new soapclient('http://api.delcampe.net/soap.php?wsdl', true);
+    $objSoapClient = new soapclient('https://api.delcampe.net/soap.php?wsdl', true);
 
     var_export($objSoapClient->getServerTime());
 ?>
@@ -48,7 +48,7 @@ use strict;
 use warnings;
 
 my $service = SOAP::Lite;
-   -> service('http://api.delcampe.net/soap.php?wsdl');
+   -> service('https://api.delcampe.net/soap.php?wsdl');
 
 print $service->getServerTime()->result;
 ```
@@ -68,7 +68,7 @@ class DelcampeSoap
     end
 end
 
-dsoap = DelcampeSoap.new "http://api.delcampe.net/soap.php?wsdl"
+dsoap = DelcampeSoap.new "https://api.delcampe.net/soap.php?wsdl"
 response = dsoap.connection.get_server_time
 puts response.to_hash[:get_server_time_response][:get_server_time_return]
 ```
