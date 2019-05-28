@@ -59,7 +59,7 @@ The notification you want to test
 
 ```
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
