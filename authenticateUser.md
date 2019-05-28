@@ -52,7 +52,7 @@ Call authenticateUser() only once per session. Your token will be available duri
 # Code example (PHP)
 ```
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
