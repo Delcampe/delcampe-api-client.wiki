@@ -132,7 +132,7 @@ $data['images']                      = array(
 );
 
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
 if ($return->status === true) {
