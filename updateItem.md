@@ -108,7 +108,7 @@ $data['prefered_end_day']            = 'mon';
 $data['prefered_end_hour']           = '15:00';
 
 //FUNCTION CALL
-$objSoapClient = new SoapClient('http://api.delcampe.net/soap.php?wsdl');
+$objSoapClient = new SoapClient('https://api.delcampe.net/soap.php?wsdl');
 $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 
 if ($return->status === true) {
