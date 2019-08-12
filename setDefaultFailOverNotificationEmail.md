@@ -60,7 +60,7 @@ $return = $objSoapClient->authenticateUser('MyPersonalApiKey');
 if ($return->status === true) {
   $return = $objSoapClient->setDefaultFailOverNotificationEmail($return->data, 'john.doo@mysite.com');
 
-  if (return->status === true) {
+  if ($return->status === true) {
     var_export($return->data, 1);
   } else {
     var_export($return->errorMsg, 1);
