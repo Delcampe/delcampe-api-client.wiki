@@ -1,1 +1,0 @@
-WantedActions is an array of [[stringObject]].

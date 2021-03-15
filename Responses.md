@@ -1,8 +1,0 @@
-* [[ResponseSimple]]
-* [[ResponseSimpleBulk]]
-* [[ResponseItem]]
-* [[ResponseCategory]]
-* [[ResponseAccessKey]]
-* [[ResponseApiKey]]
-* [[ResponseComplex]]
-* [[ResponseNotificationSetting]]
